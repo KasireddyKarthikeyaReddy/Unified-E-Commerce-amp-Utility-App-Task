@@ -1,0 +1,32 @@
+.bottom-tabs {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem 0;
+  background: var(--color-surface, #f8fafc);
+  border-top: 1px solid var(--color-border, #e2e8f0);
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.bottom-tabs__link {
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  color: var(--color-text-muted, #64748b);
+  font-weight: 500;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.bottom-tabs__link:hover {
+  color: var(--color-primary, #2563eb);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.bottom-tabs__link--active {
+  color: var(--color-primary, #2563eb);
+  background: rgba(37, 99, 235, 0.12);
+}

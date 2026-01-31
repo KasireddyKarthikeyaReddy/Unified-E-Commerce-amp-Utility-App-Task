@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Headphones",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "3",
+    "name": "Smart Watch",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "4",
+    "name": "Portable Speaker",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1545127398-14699f92334b?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "5",
+    "name": "USB-C Hub",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "6",
+    "name": "Desk Lamp",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "7",
+    "name": "Laptop Stand",
+    "price": 45.99,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "8",
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop"
+  }
+]

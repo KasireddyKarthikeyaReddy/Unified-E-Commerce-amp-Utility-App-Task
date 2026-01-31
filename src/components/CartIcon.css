@@ -1,0 +1,39 @@
+.cart-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text, #1e293b);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.cart-icon:hover {
+  background: var(--color-surface, #f1f5f9);
+  color: var(--color-primary, #2563eb);
+}
+
+.cart-icon__svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cart-icon__badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  background: var(--color-primary, #2563eb);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
